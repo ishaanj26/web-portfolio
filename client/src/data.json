@@ -21,10 +21,6 @@
       "href": "#skills"
     },
     {
-      "name": "Services",
-      "href": "#services"
-    },
-    {
       "name": "Contact",
       "href": "#contact-me"
     }
@@ -284,37 +280,51 @@
       ],
       "align": "left"
     },
-    {
-      "id": 6,
-      "title": "Software Research & System Design",
-      "description": "Exploring software architecture, data structures, and business-driven development.",
-      "icon": "Lightbulb",
-      "period": "2024 - Present",
-      "details": "Developed a Smart Parking System, focusing on efficiency, automation, and IoT integration. Conducted research on Software Requirement Specification (SRS) documentation, learning how to plan and document large-scale projects effectively. Also explored database management and system design for optimized application performance.",
-      "skills": [
-        "Software Architecture",
-        "DBMS",
-        "System Design",
-        "Business Analysis",
-        "Project Documentation"
-      ],
-      "align": "right"
-    },
-    {
-      "id": 7,
-      "title": "Business & Tech Synergy",
-      "description": "Merging technology with strategic business insights.",
-      "icon": "BarChart",
-      "period": "2025 - Present",
-      "details": "Pursuing interests in business development alongside technical skills. Working at Traincape has provided exposure to how businesses leverage technology. Additionally, considering an MBA with a focus on management and entrepreneurship to bridge the gap between tech innovation and business impact.",
-      "skills": [
-        "Business Development",
-        "Market Research",
-        "Tech-Driven Innovation",
-        "Entrepreneurship"
-      ],
-      "align": "left"
-    }
+     {
+    "id": 8,
+    "title": "Technical QA & Software Engineering",
+    "description": "Ensuring enterprise software reliability through backend validation, API testing, and debugging.",
+    "icon": "ShieldCheck",
+    "period": "September 2025 - Present",
+    "details": "Working with enterprise applications and backend systems, focusing on Technical QA, software validation, and business workflow testing. Experienced in validating REST APIs using Postman, testing .NET WebAPI services, performing SQL database verification, debugging backend issues, and ensuring data integrity across integrated systems. Gained exposure to enterprise application workflows, ServiceNow, and end-to-end software testing.",
+    "skills": [
+      "Technical QA",
+      ".NET",
+      "C#",
+      "Blazor",
+      ".NET WebAPI",
+      "SQL",
+      "Postman",
+      "REST API Testing",
+      "Database Validation",
+      "Backend Debugging",
+      "ServiceNow",
+      "Enterprise Applications"
+    ],
+    "align": "right"
+  },
+  {
+    "id": 9,
+    "title": "Full-Stack Development & API Testing at TrainCape Tech",
+    "description": "Developing web applications while ensuring backend functionality, authentication, and API reliability.",
+    "icon": "Code",
+    "period": "March 2025 - June 2025",
+    "details": "Worked on full-stack web development using the MERN stack, contributing to application development and backend functionality. Worked with MongoDB, Express.js, React.js, and Node.js. Also performed UI testing, authentication testing, API validation using Postman, database verification, and debugging. Collaborated through Git and GitHub, gaining practical experience with branching, commits, and team-based development.",
+    "skills": [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Postman",
+      "API Testing",
+      "Authentication",
+      "Database Testing",
+      "Git",
+      "GitHub",
+      "Debugging"
+    ],
+    "align": "left"
+  }
   ],
   "skillsData": [
     {

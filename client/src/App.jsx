@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -12,7 +11,6 @@ import Footer from './pages/Footer'
 import Projects from './pages/Projects'
 import Skills from './pages/Skills'
 import GoToTop from './components/GoToTop/GoToTop'
-import Services from './pages/Services'
 
 function App() {
   return (
@@ -35,9 +33,7 @@ function App() {
       <div id="skills">
         <Skills />
       </div>
-      <div id="services">
-        <Services />
-      </div>
+     
       <div id="contact-me">
         <ContactMe />
       </div>

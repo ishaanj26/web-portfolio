@@ -31,30 +31,19 @@ function ContactMe() {
 
             const data = await response.json();
 
-            if (response.ok) {
-                setSubmitted(true);
-                setFormState({ name: "", email: "", description: "" });
-            } else {
-                alert(data.message || "Submission failed!");
-                setIsSubmitting(false);
+            if (!response.ok) {
+                toast.error(data.message || "Could not send your message.");
                 return
             }
-        } catch (error) {
-            alert("Something went wrong!");
-            setIsSubmitting(false);
-            return
-        }
-        // Simulate form submission
-        setTimeout(() => {
-            setIsSubmitting(false)
-            setSubmitted(true)
 
-            // Reset form after showing success message
-            setTimeout(() => {
-                setSubmitted(false)
-                setFormState({ name: "", email: "", description: "" })
-            }, 3000)
-        }, 1500)
+            setFormState({ name: "", email: "", description: "" });
+            setSubmitted(true);
+            setTimeout(() => setSubmitted(false), 3000);
+        } catch {
+            toast.error("Unable to send your message. Please try again later.");
+        } finally {
+            setIsSubmitting(false);
+        }
     }
 
     return (
